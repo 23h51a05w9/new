@@ -1,0 +1,22 @@
+body{
+    font-family: monospace;
+}
+main{
+    background-color: rgba(39, 36, 207, 0.396);
+    color: rgb(0, 0, 0);
+    margin-left: 10px;
+    margin-right: 60%;
+    height: 100%;
+}
+footer{
+    background-color: chartreuse;
+    align-content: center;
+}
+nav{
+    background-color: aqua;
+    align-content:center;
+}
+.box{
+    background-color: rgb(236, 15, 15);
+    border: 1px solid blue;
+}
